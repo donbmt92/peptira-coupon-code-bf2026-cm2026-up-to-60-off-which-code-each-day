@@ -1,8 +1,8 @@
-# Peptira Coupon Code BF2026 or CM2026: 50% Off + 10% Back — Which Code to Use on Each Day From Thanksgiving to Cyber Monday
+# Peptira Coupon Code BF2026 or CM2026: Up to 60% Off (50% Off + 10% Back) — Which Code Each Day
 
 ![Peptira Coupon Code BF2026 and CM2026: up to 50% off + 10% back in store credit; also PEPTIDESAVE10 and 10OFF](peptira-coupon-code-bf2026-cm2026-banner.jpg)
 
-Peptira Coupon Code BF2026 or CM2026: 50% off + 10% back from Thanksgiving to Cyber Monday 2026. Which code to use each day, and when orders ship.
+Peptira Coupon Code BF2026 or CM2026: up to 60% off (50% off + 10% back in store credit). Thanksgiving to Cyber Monday, day by day, and when orders ship.
 
 > **The short version**
 >
